@@ -1,0 +1,16 @@
+{
+    "modules": [
+        "sprint_project_form",
+        "sprint_backlog_form",
+        "sprint_task_form"
+    ],
+    "module_directory_name": "module/sprint_modules",
+    "experimental_mode": false,
+    "learning_mode": false,
+    "unfreezed": true,
+    "use_cubit": false,
+    "ignore_core_generator_for_directories": [
+        "lib/model",
+        "lib/models"
+    ]
+}
